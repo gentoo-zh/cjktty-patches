@@ -26,6 +26,13 @@ The patches are based on
 
 **Font data and code are separate patches: all eight kernels share one 12 MB font patch, and each kernel has a 33–44 KB code patch.**
 
+### 2026.12.01 / 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.120, 6.18.66, 7.3.7, 7.4-rc5
+
+- Record 6.12.120, 6.18.66, 7.3.7 and 7.4-rc5 against the patches they already
+  use; each still applies at fuzz 0.
+- Both stages passed for every release above in each form it ships, so
+  `SUPPORTED.md` now lists the 2026-12-01 releases.
+
 ### 2026.11.23 / 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, 7.4-rc4
 
 - Add `v6.x/cjktty-6.6.163.patch`, `v6.x/cjktty-6.1.193.patch`,
@@ -46,19 +53,6 @@ The patches are based on
 - Both stages passed with `cjktty-font-unifont-18.0.01.patch` and those code
   patches, and with the combined 6.12.117 and 6.18.63 patches, so `SUPPORTED.md`
   now lists the 2026-11-17 releases.
-
-### 2026.11.16 / 5.10.274, 5.15.225, 6.1.192, 6.6.162, 6.12.117, 6.18.63, 7.3.4, 7.4-rc3
-
-- Add `v7.x/cjktty-code-7.4-rc3.patch`, ported from `cjktty-code-7.3.4.patch`.
-  7.4 replaced `fbcon_fill_cursor_mask()` with `fbcon_cursor_glyph()`, and the
-  patch's `font_bits()` declaration in `fbcon.h` sat beside the old prototype,
-  so that hunk takes the new context. Every other hunk is unchanged: the CJK
-  cursor code changes the cursor image, not the mask that 7.4 rewrote.
-- Both stages passed with `cjktty-font-unifont-18.0.01.patch` and the new code
-  patch.
-- Both stages passed for 5.10.274, 5.15.225, 6.1.192, 6.6.162, 6.12.117, 6.18.63
-  and 7.3.4 with `cjktty-font-unifont-18.0.01.patch` and the code patches they
-  already use, so `SUPPORTED.md` now lists the 2026-11-16 releases.
 
 Complete release history is recorded in [CHANGELOG.md](CHANGELOG.md).
 
