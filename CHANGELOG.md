@@ -1,5 +1,15 @@
 # Changes
 
+## 2026.12.06 / 6.1.194, 6.6.164, 6.12.121, 6.18.67, 7.3.8, 7.4-rc5
+
+- Record 6.1.194, 6.6.164, 6.12.121, 6.18.67 and 7.3.8 against the patches
+  they already use; each still applies at fuzz 0.
+- Linux 5.10 and 5.15 reached end of life with 5.10.276 and 5.15.227 and leave
+  the matrix. Both final releases still apply, build and render with the
+  patches they already use.
+- Both stages passed for every release above in each form it ships, so
+  `SUPPORTED.md` now lists the 2026-12-06 releases.
+
 ## 2026.12.01 / 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.120, 6.18.66, 7.3.7, 7.4-rc5
 
 - Record 6.12.120, 6.18.66, 7.3.7 and 7.4-rc5 against the patches they already

@@ -24,7 +24,17 @@ The patches are based on
 
 ## Updates
 
-**Font data and code are separate patches: all eight kernels share one 12 MB font patch, and each kernel has a 33–44 KB code patch.**
+**Font data and code are separate patches: all six kernels share one 12 MB font patch, and each kernel has a 33–44 KB code patch.**
+
+### 2026.12.06 / 6.1.194, 6.6.164, 6.12.121, 6.18.67, 7.3.8, 7.4-rc5
+
+- Record 6.1.194, 6.6.164, 6.12.121, 6.18.67 and 7.3.8 against the patches
+  they already use; each still applies at fuzz 0.
+- Linux 5.10 and 5.15 reached end of life with 5.10.276 and 5.15.227 and leave
+  the matrix. Both final releases still apply, build and render with the
+  patches they already use.
+- Both stages passed for every release above in each form it ships, so
+  `SUPPORTED.md` now lists the 2026-12-06 releases.
 
 ### 2026.12.01 / 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.120, 6.18.66, 7.3.7, 7.4-rc5
 
@@ -43,16 +53,6 @@ The patches are based on
   use; each still applies at fuzz 0.
 - Both stages passed for every release above in each form it ships, so
   `SUPPORTED.md` now lists the 2026-11-23 releases.
-
-### 2026.11.17 / 5.10.274, 5.15.225, 6.1.192, 6.6.162, 6.12.118, 6.18.64, 7.3.5, 7.4-rc3
-
-- Record 6.12.118, 6.18.64 and 7.3.5 against the patches they already use.
-  6.12.118 and 6.18.64 changed `drivers/video/fbdev/core/fbcon_rotate.c` so that
-  `fbcon_rotate_font()` rebuilds the rotated font when `par->fontbuffer` is NULL;
-  the change is outside the patched hunks.
-- Both stages passed with `cjktty-font-unifont-18.0.01.patch` and those code
-  patches, and with the combined 6.12.117 and 6.18.63 patches, so `SUPPORTED.md`
-  now lists the 2026-11-17 releases.
 
 Complete release history is recorded in [CHANGELOG.md](CHANGELOG.md).
 
