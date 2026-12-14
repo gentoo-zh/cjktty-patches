@@ -26,6 +26,13 @@ The patches are based on
 
 **Font data and code are separate patches: all six kernels share one 12 MB font patch, and each kernel has a 33–44 KB code patch.**
 
+### 2026.12.15 / 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9, 7.4-rc7
+
+- Record 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9 and 7.4-rc7 against the
+  patches they already use; each still applies at fuzz 0.
+- Both stages passed for every release above in each form it ships, so
+  `SUPPORTED.md` now lists the 2026-12-15 releases.
+
 ### 2026.12.06 / 6.1.194, 6.6.164, 6.12.121, 6.18.67, 7.3.8, 7.4-rc5
 
 - Record 6.1.194, 6.6.164, 6.12.121, 6.18.67 and 7.3.8 against the patches
@@ -42,17 +49,6 @@ The patches are based on
   use; each still applies at fuzz 0.
 - Both stages passed for every release above in each form it ships, so
   `SUPPORTED.md` now lists the 2026-12-01 releases.
-
-### 2026.11.23 / 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, 7.4-rc4
-
-- Add `v6.x/cjktty-6.6.163.patch`, `v6.x/cjktty-6.1.193.patch`,
-  `v5.x/cjktty-5.15.226.patch` and `v5.x/cjktty-5.10.275.patch` with their code
-  patches. These releases added `#include "fbcon_rotate.h"` to `bitblit.c`, which
-  moved the context of the first hunk there; every other hunk is unchanged.
-- Record 6.12.119, 6.18.65, 7.3.6 and 7.4-rc4 against the patches they already
-  use; each still applies at fuzz 0.
-- Both stages passed for every release above in each form it ships, so
-  `SUPPORTED.md` now lists the 2026-11-23 releases.
 
 Complete release history is recorded in [CHANGELOG.md](CHANGELOG.md).
 
