@@ -1,5 +1,12 @@
 # Changes
 
+## 2026.12.20 / 6.1.196, 6.6.166, 6.12.123, 6.18.69, 7.3.10
+
+- Record 6.1.196, 6.6.166, 6.12.123, 6.18.69 and 7.3.10 against the patches
+  they already use; each still applies at fuzz 0.
+- Both stages passed for every release above in each form it ships, so
+  `SUPPORTED.md` now lists these releases.
+
 ## 2026.12.15 / 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9, 7.4-rc7
 
 - Record 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9 and 7.4-rc7 against the

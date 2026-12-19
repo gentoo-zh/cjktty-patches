@@ -26,6 +26,13 @@ The patches are based on
 
 **Font data and code are separate patches: all six kernels share one 12 MB font patch, and each kernel has a 33–44 KB code patch.**
 
+### 2026.12.20 / 6.1.196, 6.6.166, 6.12.123, 6.18.69, 7.3.10
+
+- Record 6.1.196, 6.6.166, 6.12.123, 6.18.69 and 7.3.10 against the patches
+  they already use; each still applies at fuzz 0.
+- Both stages passed for every release above in each form it ships, so
+  `SUPPORTED.md` now lists these releases.
+
 ### 2026.12.15 / 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9, 7.4-rc7
 
 - Record 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9 and 7.4-rc7 against the
@@ -42,13 +49,6 @@ The patches are based on
   patches they already use.
 - Both stages passed for every release above in each form it ships, so
   `SUPPORTED.md` now lists the 2026-12-06 releases.
-
-### 2026.12.01 / 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.120, 6.18.66, 7.3.7, 7.4-rc5
-
-- Record 6.12.120, 6.18.66, 7.3.7 and 7.4-rc5 against the patches they already
-  use; each still applies at fuzz 0.
-- Both stages passed for every release above in each form it ships, so
-  `SUPPORTED.md` now lists the 2026-12-01 releases.
 
 Complete release history is recorded in [CHANGELOG.md](CHANGELOG.md).
 
