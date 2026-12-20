@@ -1,5 +1,12 @@
 # Changes
 
+## 2026.12.21 / 6.18.70
+
+- Record 6.18.70 against the patch it already uses; it still applies at
+  fuzz 0.
+- Both stages passed for 6.18.70 in each form it ships, so
+  `SUPPORTED.md` now lists it.
+
 ## 2026.12.20 / 6.1.196, 6.6.166, 6.12.123, 6.18.69, 7.3.10
 
 - Record 6.1.196, 6.6.166, 6.12.123, 6.18.69 and 7.3.10 against the patches
