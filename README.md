@@ -26,6 +26,13 @@ The patches are based on
 
 **Font data and code are separate patches: all six kernels share one 12 MB font patch, and each kernel has a 33–44 KB code patch.**
 
+### 2026.12.21 / 6.18.70
+
+- Record 6.18.70 against the patch it already uses; it still applies at
+  fuzz 0.
+- Both stages passed for 6.18.70 in each form it ships, so
+  `SUPPORTED.md` now lists it.
+
 ### 2026.12.20 / 6.1.196, 6.6.166, 6.12.123, 6.18.69, 7.3.10
 
 - Record 6.1.196, 6.6.166, 6.12.123, 6.18.69 and 7.3.10 against the patches
@@ -39,16 +46,6 @@ The patches are based on
   patches they already use; each still applies at fuzz 0.
 - Both stages passed for every release above in each form it ships, so
   `SUPPORTED.md` now lists the 2026-12-15 releases.
-
-### 2026.12.06 / 6.1.194, 6.6.164, 6.12.121, 6.18.67, 7.3.8, 7.4-rc5
-
-- Record 6.1.194, 6.6.164, 6.12.121, 6.18.67 and 7.3.8 against the patches
-  they already use; each still applies at fuzz 0.
-- Linux 5.10 and 5.15 reached end of life with 5.10.276 and 5.15.227 and leave
-  the matrix. Both final releases still apply, build and render with the
-  patches they already use.
-- Both stages passed for every release above in each form it ships, so
-  `SUPPORTED.md` now lists the 2026-12-06 releases.
 
 Complete release history is recorded in [CHANGELOG.md](CHANGELOG.md).
 
