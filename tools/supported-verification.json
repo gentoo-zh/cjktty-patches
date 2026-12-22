@@ -3492,5 +3492,29 @@
       "cjktty-font-unifont-18.0.01.patch": "afb193cfef9d8be2fa975dd8542b48f5f046bf68e336817b3b093196a702fea7",
       "v6.x/cjktty-code-6.18.63.patch": "6230104f8aa22ae8e277730b65d7f7e4102ceb0cbb60bde5ea5820f63aa75166"
     }
+  },
+  {
+    "kernel": "7.4",
+    "form": "split",
+    "stage": "stage-1",
+    "date": "2026-12-22",
+    "font_patch": "cjktty-font-unifont-18.0.01.patch",
+    "code_patch": "v7.x/cjktty-code-7.4.patch",
+    "digests": {
+      "cjktty-font-unifont-18.0.01.patch": "afb193cfef9d8be2fa975dd8542b48f5f046bf68e336817b3b093196a702fea7",
+      "v7.x/cjktty-code-7.4.patch": "8f861214ca2c58d50a8fa51650d882b25c4573f7acefdb00dc34d2610ca9c32d"
+    }
+  },
+  {
+    "kernel": "7.4",
+    "form": "split",
+    "stage": "stage-2",
+    "date": "2026-12-22",
+    "font_patch": "cjktty-font-unifont-18.0.01.patch",
+    "code_patch": "v7.x/cjktty-code-7.4.patch",
+    "digests": {
+      "cjktty-font-unifont-18.0.01.patch": "afb193cfef9d8be2fa975dd8542b48f5f046bf68e336817b3b093196a702fea7",
+      "v7.x/cjktty-code-7.4.patch": "8f861214ca2c58d50a8fa51650d882b25c4573f7acefdb00dc34d2610ca9c32d"
+    }
   }
 ]
