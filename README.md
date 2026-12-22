@@ -26,6 +26,13 @@ The patches are based on
 
 **Font data and code are separate patches: all six kernels share one 12 MB font patch, and each kernel has a 33–44 KB code patch.**
 
+### 2026.12.22 / 7.4
+
+- Add `v7.x/cjktty-code-7.4.patch` for Linux 7.4, carrying the bytes the 7.4-rc3
+  code patch already had; it applies at fuzz 0. Linux 7.4 is published in split
+  form only: apply `cjktty-font-unifont-18.0.01.patch`, then the code patch.
+- Both stages passed for 7.4, so `SUPPORTED.md` now lists it.
+
 ### 2026.12.21 / 6.18.70
 
 - Record 6.18.70 against the patch it already uses; it still applies at
@@ -39,13 +46,6 @@ The patches are based on
   they already use; each still applies at fuzz 0.
 - Both stages passed for every release above in each form it ships, so
   `SUPPORTED.md` now lists these releases.
-
-### 2026.12.15 / 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9, 7.4-rc7
-
-- Record 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9 and 7.4-rc7 against the
-  patches they already use; each still applies at fuzz 0.
-- Both stages passed for every release above in each form it ships, so
-  `SUPPORTED.md` now lists the 2026-12-15 releases.
 
 Complete release history is recorded in [CHANGELOG.md](CHANGELOG.md).
 

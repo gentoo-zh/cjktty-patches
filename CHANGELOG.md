@@ -1,5 +1,12 @@
 # Changes
 
+## 2026.12.22 / 7.4
+
+- Add `v7.x/cjktty-code-7.4.patch` for Linux 7.4, carrying the bytes the 7.4-rc3
+  code patch already had; it applies at fuzz 0. Linux 7.4 is published in split
+  form only: apply `cjktty-font-unifont-18.0.01.patch`, then the code patch.
+- Both stages passed for 7.4, so `SUPPORTED.md` now lists it.
+
 ## 2026.12.21 / 6.18.70
 
 - Record 6.18.70 against the patch it already uses; it still applies at
