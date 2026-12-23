@@ -1,5 +1,12 @@
 # Changes
 
+## 2026.12.23 / 6.18.71, 7.3.11
+
+- Record 6.18.71 and 7.3.11 against the patches they already use; each still
+  applies at fuzz 0.
+- Both stages passed for every release above in each form it ships, so
+  `SUPPORTED.md` now lists the 2026-12-23 releases.
+
 ## 2026.12.22 / 7.4
 
 - Add `v7.x/cjktty-code-7.4.patch` for Linux 7.4, carrying the bytes the 7.4-rc3
